@@ -242,6 +242,9 @@ d. :download:`misc.tsv <./meta_2.tsv>`
 Specific Options
 ----------------------
 
+.. note:: 
+    As of version 0.6.6, `--retain-branch-lengths` is a no-op due to `issues with that argument causing trees to be written with invalid branch lengths <https://github.com/yatisht/usher/pull/393>`__. Using it will not cause an error, but it does not do anything anymore and may be removed in the future.
+
 .. code-block:: sh
 
   --input-mat (-i): For this specific command, the input can either be a standard MAT protobuf or an Augur-v2-formatted MAT JSON, ala Nextstrain.
@@ -275,7 +278,7 @@ Specific Options
   --write-mat (-o): Write the selected subtree as a new protobuf file to the target file. 
   --collapse-tree (-O): Collapse the MAT before writing it to protobuf output. Used only with the write-mat option.
   --write-json (-j): Write an Auspice-compatbile json representing the selected subtree.
-  --retain-branch-length (-E): Use to not recalculate branch lengths with saving newick output. Used only with -t
+  --retain-branch-length (-E): [NO-OP IN v0.6.6] Use to not recalculate branch lengths with saving newick output. Used only with -t
   --write-tree (-t): Write a newick string representing the selected subtree to the target file. 
   --write-taxodium (-l): Write a taxonium-format protobuf to the target file. (Taxonium used to be called taxodium, argument name has not been changed)
   --x-scale (-G): Specifies custom X-axis scaling for taxonium output. Does not affect other output formats.
