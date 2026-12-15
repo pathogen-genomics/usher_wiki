@@ -54,6 +54,9 @@ summary
 If no specific arguments are set, prints the number of nodes, number of samples, number of condensed nodes, 
 and total tree parsimony of the input mat to standard output.
 
+.. note:: 
+    When using `matUtils summary` with a reference genome (`-f`), it must be standard FASTA format, and it must not be gzipped.
+
 **Amino acid translations**
 
 ``matUtils summary --translate <output.tsv> -i <input.pb> -g <annotations.gtf> -f <reference.fasta>`` 
